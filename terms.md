@@ -3,9 +3,8 @@ title: Terms of Use (EULA)
 permalink: /terms/
 ---
 
-
 **App:** Positivity
-**Last updated:** July 4, 2026
+**Last updated:** November 29, 2026
 
 These Terms of Use ("Terms") are a legal agreement between you and Positivity ("we", "us") governing your use of the Positivity app. By downloading, accessing, or using the app, you agree to these Terms. If you do not agree, do not use the app.
 
@@ -74,6 +73,6 @@ We may update these Terms from time to time. We will update the "Last updated" d
 
 ## 12. Contact
 
-Questions about these Terms: use the in-app feedback form (Profile > Privacy & data).
+Questions about these Terms: use Contact us in the app (Profile > Privacy & data > Contact us), or the form at https://kayadorogi.github.io/positivity-app-legal/support/.
 
 https://kayadorogi.github.io/positivity-app-legal/terms/
