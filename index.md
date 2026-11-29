@@ -7,5 +7,6 @@ permalink: /
 
 - [Privacy Policy](privacy/)
 - [Terms of Use (EULA)](terms/)
+- [Contact support](support/)
 
-For support, use the feedback form inside the app (Profile > Privacy & data).
+Need help? [Send us a message](support/), or write to us from the app under Profile > Privacy & data > Contact us.
