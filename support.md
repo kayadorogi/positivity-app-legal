@@ -3,7 +3,7 @@ title: Contact Positivity support
 permalink: /support/
 # The Supabase Edge Function that receives messages. Set this to your project's URL, e.g.
 # https://abcdefghijklmnop.supabase.co/functions/v1/contact  (not a secret: it's a public endpoint).
-contact_endpoint: "REPLACE_WITH_SUPABASE_PROJECT_URL/functions/v1/contact"
+contact_endpoint: "https://wvwalynrcruiybwolphs.supabase.co/functions/v1/contact"
 ---
 
 # Contact us
