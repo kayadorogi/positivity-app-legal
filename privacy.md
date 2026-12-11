@@ -4,7 +4,7 @@ permalink: /privacy/
 ---
 
 **App:** Positivity
-**Last updated:** November 29, 2026
+**Last updated:** December 11, 2026
 
 This Privacy Policy explains what information Positivity ("we", "us", "the app") collects, why we collect it, who we share it with, and the choices you have. By using Positivity you agree to this policy.
 
@@ -12,10 +12,10 @@ If you have any questions, contact us from the app (Profile > Privacy & data > C
 
 ## Summary
 
-- You can use the core app (logging wins, growing your garden) with data stored on your device.
-- When you create an account, your data is stored with our backend provider (Supabase) so it can sync.
+- You sign in with an email account. Your wins and settings are stored with our backend provider (Supabase) so they sync and stay safe.
+- Friends and circle members you add can see the moments you share with them. Moments go to the anonymous Community feed only if you turn that on.
 - We use usage analytics (PostHog), associated only with a random account ID and never your email or name, to improve the app. You can opt out in Profile > Privacy & data.
-- If you turn on personalized AI encouragement, the text of your wins may be sent to our AI provider (Anthropic) to generate a response. This is off by default and you can turn it off at any time.
+- If you turn on personalized AI encouragement, the text of your wins (and the mood you picked) may be sent to our AI provider (Anthropic) to generate a response. This is off by default and you can turn it off at any time.
 - You can delete your account and all associated data from inside the app.
 
 ## Information We Collect
@@ -23,27 +23,35 @@ If you have any questions, contact us from the app (Profile > Privacy & data > C
 We collect only what we need to run the app:
 
 - **Account information:** your email address, used to sign you in and secure your account.
-- **Your content:** the wins you write (text), your mood selections, and any optional photos you choose to attach to a win.
+- **Your content:** the wins you write (text) and your mood selections. Photos you attach to a win stay on your device; we store only a reference to the file, never the photo itself.
 - **Profile data:** your display name (optional), preferences such as reminder time and theme, and gameplay state such as level, points, and streaks.
 - **A user identifier:** a unique account ID we use to associate your content with your account.
 - **Usage and diagnostics data:** product events (for example, which screens are used and whether key actions succeed), associated with your account ID but never your email or name, collected through our analytics provider; and crash reports with technical details about errors, collected through our crash-reporting provider.
 - **Purchase information:** a record of your subscription or in-app purchases (product, dates, status) linked to your account ID. Apple handles payment; we never receive your card details.
 - **Support messages:** if you contact us, your message, its topic, and the email address you give us so we can reply.
+- **Reports:** if you report a moment or a person, we keep the report (what was reported, any reason you give, and your account ID) so we can review it.
+- **Voice input:** if you speak a moment instead of typing it, Apple's speech recognition turns your speech into text. Apple may process the audio on its servers under Apple's privacy policy. We receive only the resulting text, as part of your win.
 
 We do not sell your personal information. We do not use your content to train AI models.
 
 ## How We Use Your Information
 
 - To provide the core features: saving your wins, growing your garden, tracking streaks and insights.
-- To sync your data across sessions and devices when you have an account.
+- To sync your data across sessions and devices.
 - To send the reminders you opt into.
 - To personalize encouragement, only if you turn on the AI feature (see below).
 - To understand usage patterns and fix problems, through analytics and crash reports.
 - To answer you when you contact us.
 
+## What Other People Can See
+
+- **Friends and circles:** people you add as friends, and members of circles you join, can see your username and display name, and the moments you share with friends (the text, size and date) along with cheers on them. Moments you log on the full Log a moment screen are shared with friends unless you switch that off for the moment; quick captures and the first moment you log during setup stay private. Moments you don't share with friends are never shown to friends or circles. (If you have turned on Community sharing, they still appear there, anonymously.)
+- **Community:** if you turn on Profile > Privacy & data > Share moments anonymously, moments you log from then on appear in an anonymous Community feed with no name, username, or account details. Shared moments pass an automatic word filter, and moments other people report may be hidden while we review them.
+- **Blocking and reporting:** you can block or report people in Friends and Circles, and report or hide moments in Community. Blocked people can no longer find you or see your moments in Friends and Circles. Community stays anonymous for everyone, so it does not use blocks; hide a person's posts there instead.
+
 ## AI Processing of Your Entries
 
-To make encouragement and weekly reflections feel personal, the app can send the text of your wins to our AI provider, **Anthropic** (the Claude API), which returns a short message. This processing happens only when:
+To make encouragement, weekly reflections and garden letters feel personal, the app can send the text of your wins (and, for encouragement, the mood you picked) to our AI provider, **Anthropic** (the Claude API), which returns a short message. This processing happens only when:
 
 1. The app is connected to our backend, and
 2. You have turned on personalized AI encouragement.
@@ -54,19 +62,19 @@ This feature is **off by default**. When it is off, all encouragement is generat
 
 We share data only with service providers that help us operate the app:
 
-- **Supabase** (backend, database, authentication, file storage): stores your account, content, and photos so the app can sync.
+- **Supabase** (backend, database, authentication): stores your account and content so the app can sync. Photos are not uploaded.
 - **PostHog** (product analytics): receives usage events associated with your account ID (never your email or name). You can opt out in Profile > Privacy & data.
 - **Sentry** (crash reporting): receives technical crash and error reports, with personal information scrubbed.
 - **RevenueCat** (subscription management): receives your account ID and purchase records so your subscription and purchases work across devices.
 - **Resend** (email delivery): delivers the messages you send through our contact form to our support inbox.
-- **Anthropic** (AI provider): receives the text of your wins only when you have enabled personalized AI encouragement.
+- **Anthropic** (AI provider): receives the text of your wins (and mood, for encouragement) only when you have enabled personalized AI encouragement.
 - **Apple** (App Store and in-app subscriptions): processes your subscription purchase and billing. We never receive your full payment details.
 
 Each provider processes data under its own privacy and security terms.
 
 ## Data Retention and Deletion
 
-We keep your data for as long as your account exists. You can delete your account at any time from **Profile > Privacy & data > Delete account**. Deleting your account permanently removes your wins, photos, friends, support messages, and profile from our backend. This cannot be undone.
+We keep your data for as long as your account exists. You can delete your account at any time from **Profile > Privacy & data > Delete account**. Deleting your account permanently removes your wins, friends, support messages, and profile from our backend. This cannot be undone. Photos you attached were never uploaded; they live only on your device.
 
 Note: deleting your account does not cancel an active App Store subscription. Manage or cancel your subscription in your Apple subscription settings (Settings > [your name] > Subscriptions on your device, or apps.apple.com/account/subscriptions).
 

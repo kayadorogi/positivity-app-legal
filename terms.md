@@ -4,7 +4,7 @@ permalink: /terms/
 ---
 
 **App:** Positivity
-**Last updated:** November 29, 2026
+**Last updated:** December 11, 2026
 
 These Terms of Use ("Terms") are a legal agreement between you and Positivity ("we", "us") governing your use of the Positivity app. By downloading, accessing, or using the app, you agree to these Terms. If you do not agree, do not use the app.
 
@@ -38,7 +38,7 @@ We reserve the right, at our sole discretion, to remove objectionable content an
 
 ## 5. Subscriptions, Auto-Renewal, and Cancellation
 
-Positivity offers an optional auto-renewing subscription, **Positivity Plus**, with monthly and yearly plans. The current price, billing period, and any free-trial terms are shown in the app before you purchase.
+Positivity offers an optional auto-renewing subscription, **Positivity Plus**, with monthly and yearly plans, and a yearly **Family** plan that covers up to 5 people. Plus is also available as a one-time **Lifetime** purchase, which does not renew. The current price, billing period, and any free-trial terms are shown in the app before you purchase.
 
 - **Free trial:** new subscribers may be offered a free trial. If you do not cancel before the trial ends, the subscription automatically converts to a paid subscription at the price shown.
 - **Auto-renewal:** subscriptions automatically renew at the end of each billing period at the then-current price, until you cancel.
@@ -47,9 +47,13 @@ Positivity offers an optional auto-renewing subscription, **Positivity Plus**, w
 - **Refunds:** purchases are handled by Apple. Refund requests are subject to Apple's policies.
 - Deleting your account in the app does not cancel your subscription. Cancel it through Apple.
 
+## 5a. One-Time Purchases
+
+The app also sells optional one-time items through Apple: garden worlds and content collections (yours to keep, restorable with Restore Purchases on the same Apple ID), seed packs (seeds are an in-app currency you spend on garden decorations; like all consumables, they cannot be restored), and gift subscriptions (a code that gives someone Plus for a fixed period and never renews). They are charged to your Apple ID when you buy them. None of them is required to log moments, keep streaks, or see your basic insights.
+
 ## 6. AI Disclaimer
 
-The app may generate encouragement and reflections using artificial intelligence. AI-generated content is provided for motivational and informational purposes only. It is not professional, medical, psychological, or therapeutic advice. It may be inaccurate or incomplete. Do not rely on it as a substitute for professional help. If you are in crisis, contact a qualified professional or your local emergency services.
+The app may generate encouragement, weekly reflections and garden letters using artificial intelligence (Anthropic's Claude), and labels AI-written reflections and letters as such. AI-generated content is provided for motivational and informational purposes only. It is not professional, medical, psychological, or therapeutic advice. It may be inaccurate or incomplete. Do not rely on it as a substitute for professional help. If you are in crisis, contact a qualified professional or your local emergency services.
 
 ## 7. Acceptable Use
 
