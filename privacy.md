@@ -4,7 +4,7 @@ permalink: /privacy/
 ---
 
 **App:** Positivity
-**Last updated:** December 11, 2026
+**Last updated:** December 25, 2026
 
 This Privacy Policy explains what information Positivity ("we", "us", "the app") collects, why we collect it, who we share it with, and the choices you have. By using Positivity you agree to this policy.
 
@@ -45,8 +45,8 @@ We do not sell your personal information. We do not use your content to train AI
 
 ## What Other People Can See
 
-- **Friends and circles:** people you add as friends, and members of circles you join, can see your username and display name, and the moments you share with friends (the text, size and date) along with cheers on them. Moments you log on the full Log a moment screen are shared with friends unless you switch that off for the moment; quick captures and the first moment you log during setup stay private. Moments you don't share with friends are never shown to friends or circles. (If you have turned on Community sharing, they still appear there, anonymously.)
-- **Community:** if you turn on Profile > Privacy & data > Share moments anonymously, moments you log from then on appear in an anonymous Community feed with no name, username, or account details. Shared moments pass an automatic word filter, and moments other people report may be hidden while we review them.
+- **Friends and circles:** people you add as friends, and members of circles you join, can see your username and display name, and the moments you share with friends (the text, size and date) along with cheers on them. Every moment starts as "Just for me": it is shared with friends only when you choose that for the moment on the Log a moment screen. Quick captures and the first moment you log during setup stay private. Moments you keep "Just for me" are never shown to friends, circles or the Community feed.
+- **Community:** if you turn on Profile > Privacy & data > Share moments anonymously, moments you share with friends from then on also appear in an anonymous Community feed with no name, username, or account details. Shared moments pass an automatic word filter, and moments other people report may be hidden while we review them.
 - **Blocking and reporting:** you can block or report people in Friends and Circles, and report or hide moments in Community. Blocked people can no longer find you or see your moments in Friends and Circles. Community stays anonymous for everyone, so it does not use blocks; hide a person's posts there instead.
 
 ## AI Processing of Your Entries
