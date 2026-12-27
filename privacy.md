@@ -4,7 +4,7 @@ permalink: /privacy/
 ---
 
 **App:** Positivity
-**Last updated:** December 25, 2026
+**Last updated:** December 27, 2026
 
 This Privacy Policy explains what information Positivity ("we", "us", "the app") collects, why we collect it, who we share it with, and the choices you have. By using Positivity you agree to this policy.
 
@@ -33,6 +33,10 @@ We collect only what we need to run the app:
 - **Voice input:** if you speak a moment instead of typing it, Apple's speech recognition turns your speech into text. Apple may process the audio on its servers under Apple's privacy policy. We receive only the resulting text, as part of your win.
 
 We do not sell your personal information. We do not use your content to train AI models.
+
+### Waitlist (website)
+
+If you join the waitlist on our website, we collect your email address, which phone you use, how you heard about us (if you tell us), and a short tag showing which link you came from. We use this only to tell you when Positivity launches and to understand which channels work. Supabase stores it for us. To limit spam, we also keep a scrambled (hashed) version of your IP address for a short time, then delete it. We don't sell this information or use it for advertising. To be removed, email support@positivitywins.app.
 
 ## How We Use Your Information
 
