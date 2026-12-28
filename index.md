@@ -3,10 +3,9 @@ title: Positivity
 permalink: /
 ---
 
-# Positivity
+<!-- Moved to https://positivitywins.app/ on December 27, 2026. This page only sends people there. -->
+<meta http-equiv="refresh" content="0; url=https://positivitywins.app/">
+<link rel="canonical" href="https://positivitywins.app/">
+<meta name="robots" content="noindex">
 
-- [Privacy Policy](privacy/)
-- [Terms of Use (EULA)](terms/)
-- [Contact support](support/)
-
-Need help? [Send us a message](support/), or write to us from the app under Profile > Privacy & data > Contact us.
+This page has moved to [https://positivitywins.app/](https://positivitywins.app/).

@@ -36,7 +36,7 @@ permalink: /get/
     <button id="copy" type="button" style="margin-top:0.75rem;padding:0.4rem 1rem;border-radius:999px;border:1px solid #3E8A5B;background:transparent;color:#3E8A5B;font-weight:600;cursor:pointer">Copy code</button>
   </div>
 
-  <p style="font-size:0.9rem"><a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a> · <a href="../support/">Support</a></p>
+  <p style="font-size:0.9rem"><a href="https://positivitywins.app/privacy">Privacy</a> · <a href="https://positivitywins.app/terms">Terms</a> · <a href="https://positivitywins.app/support">Support</a></p>
 </div>
 
 <script>
